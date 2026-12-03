@@ -32,6 +32,7 @@
 | `ru-blocked` | antifilter.download (ipresolve.lst + subnet.lst) |
 | `ru-whitelist` | hxehex/russia-mobile-internet-whitelist |
 | `viber` | собственный список (`Data/viber.txt`, может быть неполным) |
+| `apple` | собственный список (`Data/apple.txt`, Apple ASNs 714/6185/26976/40761/141489 из MaxMind GeoLite2-ASN) |
 | `ddos-guard` | MaxMind GeoLite2-ASN (по номерам AS) |
 | `yandex` | MaxMind GeoLite2-ASN (по номерам AS) |
 | `cloudflare`, `cloudfront`, `facebook`, `fastly`, `google`, `netflix`, `telegram`, `twitter`, `ru`, `private` | заимствованы из сборки [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) |
@@ -67,6 +68,7 @@ https://github.com/Yularzhi/geoip_russia/releases/latest/download/sing-box-rule-
 | `ru-blocked` | `https://github.com/Yularzhi/geoip_russia/releases/latest/download/geoip-ru-blocked.srs` |
 | `ru-whitelist` | `https://github.com/Yularzhi/geoip_russia/releases/latest/download/geoip-ru-whitelist.srs` |
 | `viber` | `https://github.com/Yularzhi/geoip_russia/releases/latest/download/geoip-viber.srs` |
+| `apple` | `https://github.com/Yularzhi/geoip_russia/releases/latest/download/geoip-apple.srs` |
 | `cloudflare` | `https://github.com/Yularzhi/geoip_russia/releases/latest/download/geoip-cloudflare.srs` |
 | `cloudfront` | `https://github.com/Yularzhi/geoip_russia/releases/latest/download/geoip-cloudfront.srs` |
 | `facebook` | `https://github.com/Yularzhi/geoip_russia/releases/latest/download/geoip-facebook.srs` |
